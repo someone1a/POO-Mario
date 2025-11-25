@@ -5,8 +5,8 @@ class Enemigo:
         self.posicion_y = posicion_y
         self.danio = danio
 
-    def mover(self):
-        print(f"{self.tipo} se mueve.")
+    def mover(self, dx, dy):
+        print(f"{self.tipo} se mueve a ({self.posicion_x + dx}, {self.posicion_y + dy})")
 
     def atacar(self):
         print(f"{self.tipo} ataca y causa {self.danio} de daño.")

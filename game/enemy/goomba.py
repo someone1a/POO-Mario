@@ -1,4 +1,4 @@
-from .enemigo import Enemigo
+from .base_enemy import Enemigo
 
 
 class Goomba(Enemigo):

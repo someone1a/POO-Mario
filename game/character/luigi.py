@@ -1,4 +1,4 @@
-from .personaje import Personaje
+from .base_character import Personaje
 
 
 class Luigi(Personaje):
